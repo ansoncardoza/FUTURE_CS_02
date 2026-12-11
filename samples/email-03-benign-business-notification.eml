@@ -1,0 +1,22 @@
+﻿From: "Northstar HR Team" <hr-updates@northstar.example>
+To: analyst@example.com
+Subject: Employee Benefits Portal – December Update
+Date: Fri, 11 Dec 2026 11:00:00 +0530
+Message-ID: <hr-update-2026-12@northstar.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+
+Hello Team,
+
+The employee benefits information for December has been
+updated.
+
+You can review the information through the company portal:
+
+https://portal.northstar.example/benefits
+
+Please contact your HR department if you need assistance.
+
+Regards,
+Northstar HR Team

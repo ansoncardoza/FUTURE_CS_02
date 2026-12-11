@@ -1,0 +1,23 @@
+﻿From: "Accounts Department" <billing@vendor-invoice.example>
+To: analyst@example.com
+Reply-To: payment-review@external-mail.example
+Subject: Pending Payment: Invoice INV-2026-1048
+Date: Fri, 11 Dec 2026 10:15:00 +0530
+Message-ID: <invoice-1048@vendor-invoice.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Authentication-Results: mx.example.com; spf=softfail; dkim=none; dmarc=fail
+
+Dear Accounts Team,
+
+Please find the outstanding invoice for your review.
+
+Payment is requested as soon as possible to avoid delays
+in your account.
+
+Attachment: invoice_2026.zip
+
+If you have any questions, please reply to this email.
+
+Regards,
+Accounts Department

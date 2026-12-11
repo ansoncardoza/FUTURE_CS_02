@@ -1,0 +1,26 @@
+﻿From: "Microsoft Account Support" <account-security@micros0ft-login.example>
+To: analyst@example.com
+Reply-To: verify-account@external-mail.example
+Subject: Urgent: Your Microsoft Account Will Be Suspended
+Date: Fri, 11 Dec 2026 09:30:00 +0530
+Message-ID: <account-alert-001@micros0ft-login.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Authentication-Results: mx.example.com; spf=fail; dkim=fail; dmarc=fail
+
+Dear User,
+
+We detected unusual activity on your account.
+
+Your account access will be suspended unless you verify your
+identity immediately.
+
+Please verify your account using the link below:
+
+https://micros0ft-verify.example/signin
+
+Failure to complete verification may result in permanent
+account suspension.
+
+Regards,
+Microsoft Account Security Team
